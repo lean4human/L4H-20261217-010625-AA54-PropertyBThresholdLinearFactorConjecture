@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010625-AA54-PropertyBThresholdLinearFactorConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7d16175c09889b1277d9642fb1e8daaa93645e144a53911fe57414fd1299b9fa",
+      "source": {
+        "revision": "20cc541e18ae9d961da323f9a5a86665570b59a3",
+        "path": "README.md",
+        "sha256": "cec0f7af9cc7594942c2ec1e60cceb5501751295faaa24f8ab121500ec455b09",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 445, paragraph immediately below equation (2), where Erdős gives his guess for the order of the minimum edge count.",
+        "prior_credit": "Erdős gave the quadratic-factor upper bound. Erdős and Lovász repeated the conjecture in 1975. Radhakrishnan and Srinivasan improved the lower bound in 2000."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 2$, let $m(n)$ be the least number of edges of a finite $n$-uniform hypergraph without Property B. Then $m(n)=\\Theta(n\\,2^n)$ as $n\\to\\infty$. Equivalently, there are constants $a,b>0$ such that $a n\\,2^n\\le m(n)\\le b n\\,2^n$ for every sufficiently large $n$.",
+          "title": "Erdős’s linear-factor conjecture for the Property B threshold",
+          "value": "The two-sided estimate tests the proposed order of magnitude of the least number of edges required to force a monochromatic edge."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，令 $m(n)$ 为不具备性质 B 的有限 $n$ 均匀超图的最少边数。 当 $n\\to\\infty$ 时，$m(n)=\\Theta(n\\,2^n)$。等价地，存在常数 $a,b>0$，使得对所有充分大的 $n$ 都有 $a n\\,2^n\\le m(n)\\le b n\\,2^n$。",
+          "title": "Erdős 的性质 B 阈值线性因子猜想",
+          "value": "双侧估计检验迫使任意顶点二染出现单色边所需的最少边数的猜测量级。"
+        }
+      }
+    }
+  }
 }
